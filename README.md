@@ -179,7 +179,7 @@ header nav.noshow{
 
 ## Author
 
-- Frontend Mentor - [@Maxwell-Santos](https://www.frontendmentor.io/profile/Maxwell-Santos)
+- GitHub - [@Maxwell-Santos](https://github.com/Maxwell-Santos)
 
 ### Observação
 *Para os curiosos testarem a responsividade no computador, precisa recarregar o site para trocar a img para o mobile*
